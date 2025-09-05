@@ -21,6 +21,7 @@ A minimal Angular application demonstrating mock authentication, cookie-based au
 - Node.js **v20 or higher** (use `nvm` or `nvm-windows` to switch versions)
 
 ### 📦 Install Dependencies
+Angular CLI v19 (or run npm install -g @angular/cli@19 to install)
 npm install
 Run the Application
 ng serve --open
