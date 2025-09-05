@@ -1,0 +1,57 @@
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.left-menu {
+  display: flex;
+  align-items: center;
+  gap: 16px; /* space between project name and menu items */
+}
+
+.app-name {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.user-email {
+  margin-right: 16px;
+  font-weight: 500;
+}
+
+/* Highlight active menu link */
+
+
+
+/* Left menu buttons */
+.left-menu button {
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Active menu item: softer highlight */
+.active-link {
+  background-color: #1976d2; /* slightly darker blue than toolbar */
+  color: white;
+  border-radius: 4px;
+}
+
+/* Logout button: neutral style */
+button[mat-raised-button] {
+  background-color: white;
+  color: #1976d2;
+  border: 1px solid #1976d2;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+button[mat-raised-button]:hover {
+  background-color: #1976d2;
+  color: white;
+}

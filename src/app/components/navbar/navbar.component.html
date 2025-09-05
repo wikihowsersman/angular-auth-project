@@ -1,0 +1,23 @@
+
+
+<mat-toolbar color="primary" class="navbar">
+  <div class="left-menu" *ngIf="isLoggedIn$ | async">
+    <span class="app-name">Angular Auth</span>
+    <button mat-button routerLink="/dashboard" routerLinkActive="active-link"
+      [routerLinkActiveOptions]="{ exact: true }">
+      Dashboard
+    </button>
+    <button mat-button routerLink="/items" routerLinkActive="active-link">
+      List
+    </button>
+  </div>
+
+  <span class="spacer"></span>
+
+  <ng-container *ngIf="isLoggedIn$ | async">
+    <span class="user-email">{{ userEmail$ | async }}</span>
+    <button mat-raised-button color="accent" (click)="logout()">Logout</button>
+  </ng-container>
+
+
+</mat-toolbar>

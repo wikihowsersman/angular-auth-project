@@ -1,0 +1,23 @@
+
+<div class="container">
+  <mat-card>
+    <mat-card-title>Login</mat-card-title>
+    <mat-card-content>
+      <form (ngSubmit)="onSubmit()" [formGroup]="form">
+        <mat-form-field appearance="outline" class="w-100">
+          <mat-label>Email</mat-label>
+          <input matInput formControlName="email" type="email" required>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="w-100">
+          <mat-label>Password</mat-label>
+          <input matInput formControlName="password" type="password" required>
+        </mat-form-field>
+
+        <button mat-raised-button color="primary" [disabled]="form.invalid || (loading$ | async)">Login</button>
+        <mat-progress-spinner *ngIf="loading$ | async" diameter="24" mode="indeterminate" class="mt-16"></mat-progress-spinner>
+      </form>
+      <p class="mt-16">Hint: use any email and password <strong>password</strong></p>
+    </mat-card-content>
+  </mat-card>
+</div>
