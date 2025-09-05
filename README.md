@@ -36,15 +36,15 @@ Example:
 Email: test@example.com
 Password: password
 
-Project Structure
 src/
-├── app/
-│   ├── auth/           → Login and auth logic
-│   ├── dashboard/      → Protected dashboard
-│   ├── items/          → Lazy-loaded module with ComponentStore
-│   ├── core/           → Core services (auth guard, interceptors)
-│   └── app.module.ts   → Root module
-├── assets/
-└── environments/
+ ├── app/
+ │   ├── auth/          → Login and authentication logic
+ │   ├── dashboard/     → Protected dashboard
+ │   ├── items/         → Lazy-loaded module with ComponentStore
+ │   ├── core/          → Core services (auth guard, interceptors)
+ │   └── app.module.ts  → Root module
+ ├── assets/
+ └── environments/
+
 
 
